@@ -1,0 +1,9 @@
+{
+ "v": 1,
+ "version": "v107-standalone-1-locked-1",
+ "kdf": "PBKDF2-SHA256",
+ "iter": 600000,
+ "salt": "ep6k2Meg2PoXGV+Bg9E/zA==",
+ "cipher": "AES-256-GCM",
+ "check": "PB88X60b5C6KHpjhsk3f0RCUAfY14liGTLLlgnLyuaG4PANwg7yvIA=="
+}
