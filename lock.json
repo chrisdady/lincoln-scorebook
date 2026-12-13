@@ -1,9 +1,9 @@
 {
  "v": 1,
- "version": "v108-standalone-5-locked-1",
+ "version": "v108-standalone-6-locked-1",
  "kdf": "PBKDF2-SHA256",
  "iter": 600000,
  "salt": "ep6k2Meg2PoXGV+Bg9E/zA==",
  "cipher": "AES-256-GCM",
- "check": "WV0AxLkS6C9WCvsKugBDE5O2cFMqFS1O7HLz/6uu/M3GpblPtTQgHw=="
+ "check": "iOcRuui40WTcDja6ai5KGGY5E1CBEMF9JO63Ulyxs9Db+s5qJvyDxg=="
 }

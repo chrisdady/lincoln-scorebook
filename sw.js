@@ -4,7 +4,7 @@
  * after the app is fully closed and opened again (no skipWaiting), so the code
  * never changes in the middle of a game.
  */
-const VERSION = 'v108-standalone-5-locked-1';
+const VERSION = 'v108-standalone-6-locked-1';
 const CACHE = 'lsb-' + VERSION;
 const FILES = [
   './',
